@@ -14,10 +14,10 @@ public final class Constants {
 
 
   public static class DriveConstants {
-    public static final int FRONT_LEFT_ID = 1;
-    public static final int BACK_LEFT_ID = 2;
-    public static final int FRONT_RIGHT_ID = 3;
-    public static final int BACK_RIGHT_ID = 4;
+    public static final int FRONT_LEFT_ID = 14;
+    public static final int BACK_LEFT_ID = 3;
+    public static final int FRONT_RIGHT_ID = 13;
+    public static final int BACK_RIGHT_ID = 1;
     public static final double MAX_MPS = 4.5; // Change to meters per second.
     // Neo RPM = 5676
     // Tank Drive Gear Ratio = 8.45:1
@@ -25,12 +25,13 @@ public final class Constants {
   }
 
   public static class FuelConstants {
-    public static final int INTAKE_OUTAKE_ROLLER_ID = 5;
-    public static final int FEEDER_ROLLER_ID = 6;
+    public static final int INTAKE_OUTAKE_ROLLER_ID = 2;
+    public static final int FEEDER_ROLLER_ID = 4;
     public static final int FEEDER_ROLLER_CURRENT_LIMIT = 60;
     public static final int INTAKE_OUTAKE_ROLLER_CURRENT_LIMIT = 60;
-    public static final double INTAKE_OUTAKE_ROLLER_MOTOR_SPEED = 0.8;
-    public static final double FEEDER_ROLLER_MOTOR_SPEED_INTAKE = 0.7;
-    public static final double FEEDER_ROLLER_MOTOR_SPEED_OUTAKE = -0.7;
+    public static final double INTAKE_OUTAKE_ROLLER_MOTOR_SPEED_SHOOTER = 0.675;
+    public static final double INTAKE_OUTAKE_ROLLER_MOTOR_SPEED_INTAKE = 0.35;
+    public static final double FEEDER_ROLLER_MOTOR_SPEED_INTAKE = 0.3;
+    public static final double FEEDER_ROLLER_MOTOR_SPEED_OUTAKE = -0.65;
   }
 }
