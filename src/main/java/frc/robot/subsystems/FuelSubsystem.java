@@ -41,7 +41,7 @@ public class FuelSubsystem extends SubsystemBase {
   }
 
   public void startIntake() {
-    intakeOutakeRoller.set(Constants.FuelConstants.INTAKE_OUTAKE_ROLLER_MOTOR_SPEED);
+    intakeOutakeRoller.set(Constants.FuelConstants.INTAKE_OUTAKE_ROLLER_MOTOR_SPEED_INTAKE);
     feederRoller.set(Constants.FuelConstants.FEEDER_ROLLER_MOTOR_SPEED_INTAKE);
   }
 
@@ -51,12 +51,7 @@ public class FuelSubsystem extends SubsystemBase {
   }
 
   public void startOutake() {
-    intakeOutakeRoller.set(Constants.FuelConstants.INTAKE_OUTAKE_ROLLER_MOTOR_SPEED);
+    intakeOutakeRoller.set(Constants.FuelConstants.INTAKE_OUTAKE_ROLLER_MOTOR_SPEED_SHOOTER);
     feederRoller.set(Constants.FuelConstants.FEEDER_ROLLER_MOTOR_SPEED_OUTAKE);
-  }
-
-  public void startEjection() {
-    intakeOutakeRoller.set(-1 * Constants.FuelConstants.INTAKE_OUTAKE_ROLLER_MOTOR_SPEED);
-    feederRoller.set(-1 * Constants.FuelConstants.FEEDER_ROLLER_MOTOR_SPEED_OUTAKE);
   }
 }
